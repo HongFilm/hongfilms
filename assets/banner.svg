@@ -42,7 +42,7 @@
   <!-- Wordmark & Tagline -->
   <text x="208" y="140" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">HongFilms</text>
   <text x="208" y="176" fill="#C4C6D4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Order on set, freedom in storytelling.</text>
-  <text x="208" y="205" fill="#8B8D9E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" letter-spacing="0.4">hongfilms.com  /  app.hongfilms.com  /  27 Cinema Cameras  /  22 Lens Series  /  A4 DIT Reports</text>
+  <text x="208" y="205" fill="#8B8D9E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.3">hongfilms.com  /  app.hongfilms.com  /  27 Cinema Cameras  /  22 Lens Series</text>
 
   <!-- Right module status chips -->
   <g transform="translate(918, 102)">
